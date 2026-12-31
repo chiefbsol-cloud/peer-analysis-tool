@@ -184,6 +184,10 @@ The first line notes new peers every 30 minutes and sends nothing. Without it, b
 - Only IPv4 peers get a country and company. IPv6 peers are counted under Clearnet but not looked up. Tor and I2P peers have no visible location.
 - "First to tell us" is the first peer that your node's log names. It covers the last 24 hours, or the time since the node started if that is shorter.
 
+## After an umbrelOS update
+
+An umbrelOS update can remove your cron jobs, the tools you installed and your Docker access. A power cut has done the same. The script and its files in your home folder stay. Install the tools again, run `sudo usermod -aG docker umbrel`, log out and back in, then repeat step 5.
+
 ## Check your copy
 
 Run this before changing anything in the file. Expected: `fc882273abbca22a` (203 lines).
@@ -200,6 +204,11 @@ sha256sum peer_reportv4.sh | cut -c1-16
 | v3 | 31 Dec 2026 | Clearer wording. First version published here |
 | v2 | 31 Dec 2026 | Added connections, first with blocks and changes since the last report |
 | v1 | 31 Dec 2026 | Peers, networks, countries, companies and diversity |
+
+## Related tools
+
+- [block-analysis-tool](https://github.com/chiefbsol-cloud/block-analysis-tool): how quickly new blocks reach your node
+- [bitaxe-power-analysis](https://github.com/chiefbsol-cloud/bitaxe-power-analysis): report cards for your miners
 
 ## Credits and licence
 
