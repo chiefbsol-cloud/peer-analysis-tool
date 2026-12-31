@@ -1,0 +1,16 @@
+# Reports, history and downloaded lookup tables
+logs/
+*.csv
+history.txt
+
+# Telegram details: never commit these
+peer_report_telegram.conf
+.env
+secrets*
+
+# Temporary and system files
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
